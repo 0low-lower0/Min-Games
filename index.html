@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T-Rex Runner Rescue</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>T-Rex Runner Rescue</h1>
+      <p>Jump over obstacles. If you die, beat a random minigame to return to the runner.</p>
+    </header>
+
+    <section class="game-area">
+      <canvas id="runnerCanvas" width="800" height="220"></canvas>
+      <div class="info-bar">
+        <span id="score">Score: 0</span>
+        <span id="status">Press Space to start</span>
+      </div>
+    </section>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-panel">
+        <h2 id="overlayTitle"></h2>
+        <p id="overlayText"></p>
+        <div id="minigameContainer" class="minigame-container"></div>
+        <div class="overlay-actions">
+          <button id="overlayButton" class="primary-button"></button>
+        </div>
+        <div class="mini-footer">
+          <p>Win the minigame to continue. Lose and it is game over.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Controls: Space to jump. Click tiles or cards inside the minigames.</p>
+    </footer>
+  </div>
+
+  <script src="scripts/tictactoe.js"></script>
+  <script src="scripts/colortiles.js"></script>
+  <script src="scripts/solitaire.js"></script>
+  <script src="scripts/minigames.js"></script>
+  <script src="scripts/runner.js"></script>
+</body>
+</html>
